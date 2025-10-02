@@ -1,0 +1,42 @@
+[
+  {
+    "expression": "2+2",
+    "result": "4"
+  },
+  {
+    "expression": "10/2",
+    "result": "5"
+  },
+  {
+    "expression": "5*6",
+    "result": "30"
+  },
+  {
+    "expression": "6-9",
+    "result": "-3"
+  },
+  {
+    "expression": "22*999",
+    "result": "21978"
+  },
+  {
+    "expression": "666*999",
+    "result": "665334"
+  },
+  {
+    "expression": "6666888*9999",
+    "result": "66662213112"
+  },
+  {
+    "expression": "66*88",
+    "result": "5808"
+  },
+  {
+    "expression": "66/88",
+    "result": "0.75"
+  },
+  {
+    "expression": "99*77",
+    "result": "7623"
+  }
+]
